@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio - Ревякин | Портфолио карьерного достижения студента ГБПОУ ЮУрГТК">
+  <title>Резюме — Portfolio - Ревякин</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">PR</span>
+        <span class="brand-text">
+          <strong>Portfolio - Ревякин</strong>
+          <small>ГБПОУ «ЮУрГТК» • 08.02.13</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="education.html" class="nav-link">Обучение</a></li>
+          <li><a href="career.html" class="nav-link">Карьера</a></li>
+          <li><a href="resume.html" class="nav-link active">Резюме</a></li>
+          <li><a href="achievements.html" class="nav-link">Достижения</a></li>
+          <li><a href="gallery.html" class="nav-link">Галерея работ</a></li>
+          <li><a href="reviews.html" class="nav-link">Отзывы и рекомендации</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Резюме студента</span>
+        <h1>Резюме</h1>
+        <p>Графическая версия резюме (JPG) для быстрого просмотра и кнопка для скачивания оригинала в формате PDF.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="section">
+        <div class="card resume-toolbar">
+          <div>
+            <h2 style="font-size:1.2rem; color:#0f172a;">Данила Евгеньевич Ревякин</h2>
+            <p style="font-size:0.9rem; color:#475569;">Специальность 08.02.13 • Квалификация: Техник • г. Челябинск</p>
+          </div>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="assets/resume.pdf" download="Resume_Revyakin_Danila.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Скачать файл резюме в формате PDF
+            </a>
+            <a class="btn btn-outline" href="assets/resume.jpg" download="Resume_Revyakin_Danila.jpg">
+              Скачать JPG
+            </a>
+          </div>
+        </div>
+
+        <div class="resume-preview-card">
+          <p style="font-size:0.86rem; color:#64748b; margin-bottom:14px;">Нажмите на изображение резюме, чтобы увеличить его на весь экран.</p>
+          <img
+            id="resumeImagePreview"
+            class="resume-image"
+            src="assets/resume.jpg"
+            alt="Резюме Данилы Евгеньевича Ревякина"
+          >
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <p>&copy; 2026 Данила Ревякин | ГБПОУ «Южно-Уральский государственный технический колледж»</p>
+        <p class="footer-tech">Сайт создан с помощью HTML5, CSS3 и JavaScript</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://vk.ru/Podpivas322" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+        <a href="https://t.me/podpivas42" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="mailto:danilarevakin5@gmail.com">danilarevakin5@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox / Modal -->
+  <div class="modal" id="globalModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">&times;</button>
+      <div class="modal-body" id="globalModalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

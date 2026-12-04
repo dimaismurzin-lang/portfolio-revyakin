@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio - Ревякин | Портфолио карьерного достижения студента ГБПОУ ЮУрГТК">
+  <title>Достижения — Portfolio - Ревякин</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">PR</span>
+        <span class="brand-text">
+          <strong>Portfolio - Ревякин</strong>
+          <small>ГБПОУ «ЮУрГТК» • 08.02.13</small>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Основная навигация">
+        <ul>
+          <li><a href="index.html" class="nav-link">Главная</a></li>
+          <li><a href="education.html" class="nav-link">Обучение</a></li>
+          <li><a href="career.html" class="nav-link">Карьера</a></li>
+          <li><a href="resume.html" class="nav-link">Резюме</a></li>
+          <li><a href="achievements.html" class="nav-link active">Достижения</a></li>
+          <li><a href="gallery.html" class="nav-link">Галерея работ</a></li>
+          <li><a href="reviews.html" class="nav-link">Отзывы и рекомендации</a></li>
+          <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
+
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Портфолио достижений</span>
+        <h1>Достижения</h1>
+        <p>Грамоты, сертификаты и дипломы по шести направлениям с указанием полного наименования мероприятия и года участия.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="status-banner">
+        <div>
+          <strong>Статус раздела: в процессе пополнения.</strong>
+          <div style="font-size:0.9rem; margin-top:2px;">Все категории подготовлены — вы можете добавить новую грамоту или сертификат прямо сейчас.</div>
+        </div>
+        <button type="button" class="btn btn-primary" id="toggleAchFormBtn">+ Добавить достижение</button>
+      </div>
+
+      <div class="panel-box" id="achFormPanel">
+        <h3 style="margin-bottom:14px; color:#0f172a;">Добавление нового достижения</h3>
+        <form id="achForm">
+          <div class="grid-3">
+            <div class="form-group">
+              <label for="achCategory">Категория</label>
+              <select id="achCategory" class="form-control">
+                <option value="contests">Конкурсы</option>
+                <option value="olympiads">Олимпиады</option>
+                <option value="conferences">Конференции и выставки</option>
+                <option value="social">Общественная деятельность</option>
+                <option value="sport">Творчество и спорт</option>
+                <option value="other">Разное</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="achTitle">Полное наименование конкурса / олимпиады</label>
+              <input id="achTitle" type="text" class="form-control" placeholder="Например: Областная олимпиада по технической графике" required>
+            </div>
+            <div class="form-group">
+              <label for="achYear">Год участия</label>
+              <input id="achYear" type="number" min="2020" max="2035" class="form-control" value="2026" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="achFile">Фотография сертификата, грамоты или диплома (JPG / PNG)</label>
+            <input id="achFile" type="file" accept="image/*" class="form-control">
+          </div>
+          <button type="submit" class="btn btn-primary">Сохранить достижение</button>
+        </form>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Фильтр категорий достижений">
+        <button type="button" class="filter-btn active" data-category="all">Все категории</button>
+        <button type="button" class="filter-btn" data-category="contests">Конкурсы</button>
+        <button type="button" class="filter-btn" data-category="olympiads">Олимпиады</button>
+        <button type="button" class="filter-btn" data-category="conferences">Конференции и выставки</button>
+        <button type="button" class="filter-btn" data-category="social">Общественная деятельность</button>
+        <button type="button" class="filter-btn" data-category="sport">Творчество и спорт</button>
+        <button type="button" class="filter-btn" data-category="other">Разное</button>
+      </div>
+
+      <div id="achievementsContainer"></div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <p>&copy; 2026 Данила Ревякин | ГБПОУ «Южно-Уральский государственный технический колледж»</p>
+        <p class="footer-tech">Сайт создан с помощью HTML5, CSS3 и JavaScript</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://vk.ru/Podpivas322" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+        <a href="https://t.me/podpivas42" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="mailto:danilarevakin5@gmail.com">danilarevakin5@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox / Modal -->
+  <div class="modal" id="globalModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" type="button" data-close-modal aria-label="Закрыть">&times;</button>
+      <div class="modal-body" id="globalModalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
